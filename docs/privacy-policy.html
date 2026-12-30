@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SproutSpeech — Privacy Policy</title>
+  <style>
+    :root {
+      --primary: #0D9488;
+      --primary-dark: #0F766E;
+      --accent: #4F46E5;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #2DD4BF;
+        --primary-dark: #14B8A6;
+        --accent: #818CF8;
+        --bg: #0F172A;
+        --surface: #1E293B;
+        --text: #F8FAFC;
+        --muted: #94A3B8;
+        --border: #334155;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #14B8A6 0%, #0D9488 55%, #0F766E 100%);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 8px; font-size: 2rem; }
+    header p { margin: 0; opacity: 0.92; }
+    main {
+      max-width: 780px;
+      margin: -24px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 28px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 1.15rem;
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+    h2:first-child { margin-top: 0; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+    }
+    .muted { color: var(--muted); font-size: 0.92rem; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+    a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="pill">100% On-Device · No Accounts · No Tracking</div>
+    <h1>SproutSpeech Privacy Policy</h1>
+    <p>Effective Date: December 17, 2026 · Published by <strong>Aguirre Design Solutions</strong> · Package: <code>com.aguirredesignsolutions.sproutspeech</code></p>
+  </header>
+  <main>
+    <article class="card">
+      <h2>1. Overview</h2>
+      <p>
+        SproutSpeech is a caregiver companion app that helps parents and guardians organize speech-language therapy sessions, goals, home practice routines, word wins, and care team contacts. We built SproutSpeech so your family's therapy information stays private by design.
+      </p>
+
+      <h2>2. Local On-Device Storage Only</h2>
+      <p>
+        All information you enter into SproutSpeech—including child profiles, therapy session notes, speech goals, word wins, care team provider contacts, visual flashcards, prep notes, practice minutes, and reminder schedules—is stored exclusively in local storage on your Android device via Jetpack DataStore.
+      </p>
+
+      <h2>3. No Data Collection, Accounts, or Third-Party SDKs</h2>
+      <ul>
+        <li>No user accounts or sign-in required.</li>
+        <li>No personal or child data is collected, transmitted, sold, or shared with the developer or any third party.</li>
+        <li>The app declares no <code>INTERNET</code> permission in its Android manifest.</li>
+        <li>No advertising SDKs, analytics trackers, or third-party telemetry libraries are included.</li>
+      </ul>
+
+      <h2>4. Permissions</h2>
+      <p>
+        <strong>Notifications (<code>POST_NOTIFICATIONS</code>, optional on Android 13+):</strong> Requested only if you turn on optional daily home-practice or upcoming-session reminders, which are scheduled locally on your device using Android WorkManager.
+      </p>
+
+      <h2>5. User-Initiated Sharing &amp; Backups</h2>
+      <ul>
+        <li><strong>Progress Summaries &amp; JSON Backups:</strong> Created only when you explicitly tap <em>Share</em>, <em>Copy</em>, or <em>Export JSON</em>. Once shared via another app (such as email or cloud drive), that app's privacy policy governs the exported copy.</li>
+        <li><strong>Android Auto Backup:</strong> Standard Android Auto Backup rules are included so Android can restore your local app data when you switch phones if you have device backup enabled in Android Settings.</li>
+      </ul>
+
+      <h2>6. Deleting Your Data</h2>
+      <p>
+        You can delete individual records inside SproutSpeech at any time, clear app storage in Android Settings, or uninstall the app to permanently remove all local data.
+      </p>
+
+      <h2>7. Clinical &amp; Medical Disclaimer</h2>
+      <p>
+        SproutSpeech is an organizational tool for parents and caregivers. It does not provide medical advice, clinical diagnosis, or speech-language pathology treatment. Always follow guidance from your child's licensed Speech-Language Pathologist (SLP) or healthcare provider.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p class="muted">
+        Published by <strong>Aguirre Design Solutions</strong> (Daniel Aguirre). Questions or support requests? Contact <a href="mailto:aguirredesignsolutions@gmail.com">aguirredesignsolutions@gmail.com</a>.
+      </p>
+    </article>
+    <footer>
+      <a href="./index.html">← Back to SproutSpeech</a>
+    </footer>
+  </main>
+</body>
+</html>
